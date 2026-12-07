@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about the world's largest rodent">
+  <title>Capybara Learns</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦫</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-text">Capybara Learns</span>
+      </a>
+      <nav class="nav">
+        <a href="#intro">About</a>
+        <a href="#facts">Facts</a>
+        <a href="#photos">Photos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="intro" class="hero">
+      <div class="container hero-content">
+        <h1>The Capybara!
+        </h1>
+        <p class="hero-subtitle">
+          The Capybara! Learn more about them here with facts and photos!
+        </p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">They can weigh 77 pounds to 146.</span>
+            <span class="stat-label">How much do they weigh?</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">They are from South America.</span>
+            <span class="stat-label">Where are Capybaras native to?</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Capybaras live in wet grassy areas with water nearby.</span>
+            <span class="stat-label">What kind of habitat do they live in?</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facts Section -->
+    <section id="facts" class="section facts-section">
+      <div class="container">
+        <h2>Capybara Facts</h2>
+        
+        <div class="card fact-card">
+          <div id="fact-loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading facts...</p>
+          </div>
+          
+          <div id="fact-error" class="error hidden">
+            <p>Could not load, please try again.</p>
+          </div>
+          
+          <div id="fact-content" class="fact-content">
+            <p id="fact-text" class="fact-text">
+              Press the button to learn more!
+            </p>
+          </div>
+          
+          <button id="fact-btn" class="btn btn-primary">
+            Get new fact
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="photos" class="section photos-section">
+      <div class="container">
+        <h2>Photos!</h2>
+        <p class="section-desc">Capybara pictures!</p>
+        
+        <div class="card photo-card">
+          <div id="photo-loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading photos...</p>
+          </div>
+          
+          <div id="photo-error" class="error hidden">
+            <p>Could not load a photo, please try again.</p>
+          </div>
+          
+          <div id="photo-container" class="photo-container">
+            <img id="capybara-photo" 
+                 src="" 
+                 alt="Capybara"
+                 class="capybara-img">
+            <p id="photo-alt" class="photo-caption">Loading photo…</p>
+          </div>
+          
+          <button id="photo-btn" class="btn btn-secondary">
+            New Photo
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section more-facts">
+      <div class="container">
+        <h2>Want to know more?</h2>
+        <div class="facts-grid" id="facts-grid">
+        </div>
+        <button id="load-more-btn" class="btn btn-outline">
+          Load More Facts...
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Built with javascript, HTML, and CSS along with images from Unsplash!
+      </p>
+      <p class="footer-note">
+        Thank you for visiting!
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
