@@ -1,18 +1,17 @@
 Capybara Learns
 
-A friendly educational website that lets visitors discover fun facts about capybaras and enjoy high-quality photos of them.  
-Facts come from a dedicated public API. Photos come from the **Unsplash API** (with automatic fallback).
+An educational website that lets website useres discover facts and images about capybaras all in one place! Photos come from Unsplash.
 
 
 Features
 
-- Homepage introduction with key facts about capybaras
-- **Random Fact** button – live data from the Capybara API
-- **Photo section** powered by the Unsplash API (random high-quality capybara photos + proper photographer credit)
+- Homepage introduction
+- Random Fact button
+- Photo section powered by Unsplash
 - “Load More Facts” grid
-- Loading states and error handling
-- Fully responsive design (mobile, tablet, desktop)
-- Graceful fallback: if no Unsplash key is provided, photos still work using the keyless Capybara API
+- Loading states and errors
+- Fully responsive 
+
 
 Technologies Used
 
@@ -20,5 +19,5 @@ Technologies Used
 | HTML5                   | Semantic structure|
 | CSS3                    | Responsive layouts|
 | Vanilla JavaScript      | API| 
-| [Unsplash API](https://unsplash.com/developers) | High-quality photos + attribution |
+| [Unsplash API](https://unsplash.com/developers)| Used for pictures|
 
